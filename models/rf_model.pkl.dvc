@@ -1,5 +1,5 @@
 outs:
-- md5: 23b984a1c8fcef1dc25beea176ae1eb9
-  size: 2237481
+- md5: cf7395d9bf52da7c33d15b655456cca0
+  size: 1304505
   hash: md5
   path: rf_model.pkl
